@@ -1,0 +1,582 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  max-width: 2000px;
+  margin: auto;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: black;
+  padding: 0.6rem 0.5rem;
+}
+html .view-1,
+body .view-1 {
+  width: 100%;
+}
+html .view-1 .hero-section,
+body .view-1 .hero-section {
+  background-color: #222;
+  background-image: url(./hero-section-1.webp);
+  background-size: cover;
+  background-position: 30%;
+  margin-top: 1.2rem;
+  border-radius: 7px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 1.7rem;
+  justify-content: flex-end;
+}
+html .view-1 .hero-section .hero-section-text,
+body .view-1 .hero-section .hero-section-text {
+  width: 100%;
+}
+html .view-1 .hero-section .hero-section-text h1,
+body .view-1 .hero-section .hero-section-text h1 {
+  font-size: 2.4rem;
+  font-weight: 400;
+  letter-spacing: 0.1rem;
+  line-height: 2.4rem;
+  color: #F4F2ED;
+  margin-bottom: 1rem;
+}
+html .view-1 .hero-section .hero-section-text p,
+body .view-1 .hero-section .hero-section-text p {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #e4e2df;
+  line-height: 2rem;
+}
+html .view-1 .nav,
+body .view-1 .nav {
+  display: flex;
+  justify-content: space-between;
+}
+html .view-1 .nav img,
+body .view-1 .nav img {
+  padding-left: 0.5rem;
+}
+html .view-1 .nav .cart,
+body .view-1 .nav .cart {
+  background-color: #1E1E1E;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  border: none;
+  letter-spacing: 0.1rem;
+  font-weight: 400;
+}
+html .view-1 .nav .contact,
+body .view-1 .nav .contact {
+  background-color: #CEBD63;
+  color: black;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  border: none;
+  letter-spacing: 0.05rem;
+  font-weight: 500;
+  margin-left: 0.3rem;
+  display: none;
+  cursor: pointer;
+}
+html .view-1 .nav .project,
+html .view-1 .nav .service,
+html .view-1 .nav .blog,
+html .view-1 .nav .studio,
+html .view-1 .nav .pages,
+body .view-1 .nav .project,
+body .view-1 .nav .service,
+body .view-1 .nav .blog,
+body .view-1 .nav .studio,
+body .view-1 .nav .pages {
+  background-color: #1E1E1E;
+  color: white;
+  padding: 1rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  letter-spacing: 0.1rem;
+  font-weight: 400;
+  display: none;
+}
+html .view-1 .nav .cart:hover,
+html .view-1 .nav .project:hover,
+html .view-1 .nav .service:hover,
+html .view-1 .nav .blog:hover,
+html .view-1 .nav .studio:hover,
+html .view-1 .nav .pages:hover,
+body .view-1 .nav .cart:hover,
+body .view-1 .nav .project:hover,
+body .view-1 .nav .service:hover,
+body .view-1 .nav .blog:hover,
+body .view-1 .nav .studio:hover,
+body .view-1 .nav .pages:hover {
+  background-color: #373737;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in;
+}
+html .home-service-grid,
+body .home-service-grid {
+  display: grid;
+  padding-top: 1rem;
+  gap: 1rem;
+}
+html .home-service-grid a,
+body .home-service-grid a {
+  background-color: #1E1E1E;
+  padding: 1.5rem;
+  text-decoration: none;
+  color: white;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  border: 0.05rem solid rgba(244, 242, 237, 0.1529411765);
+}
+html .home-service-grid a h1,
+body .home-service-grid a h1 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: 0.1rem;
+}
+html .home-service-grid a p,
+body .home-service-grid a p {
+  letter-spacing: 0.05rem;
+  color: rgba(244, 242, 237, 0.6);
+  line-height: 1.7rem;
+}
+html .home-service-grid a h3,
+body .home-service-grid a h3 {
+  font-size: 0.9rem;
+  font-weight: 400;
+  letter-spacing: 0.05rem;
+  padding-top: 1rem;
+}
+html .home-service-grid a:hover,
+body .home-service-grid a:hover {
+  background-color: #303030;
+  cursor: pointer;
+  transition: all 0.3s ease-in;
+}
+html .brand-logos,
+body .brand-logos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: minmax(60px, auto);
+  gap: 0.2rem;
+  margin: 1rem 0;
+  place-items: center;
+}
+html .brand-logos img,
+body .brand-logos img {
+  max-width: 90%;
+  max-height: 40%;
+  width: auto;
+  height: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+html .view-2,
+body .view-2 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+html .view-2 img,
+body .view-2 img {
+  width: 100%;
+  border-radius: 7px;
+}
+html .view-2 .view-2-info,
+body .view-2 .view-2-info {
+  padding: 2rem;
+  margin-top: 1rem;
+  background-color: #1E1E1E;
+  border-radius: 8px;
+}
+html .view-2 .view-2-info h3,
+body .view-2 .view-2-info h3 {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #F4F2ED;
+  margin-bottom: 5rem;
+}
+html .view-2 .view-2-info h1,
+body .view-2 .view-2-info h1 {
+  font-size: 2.4rem;
+  font-weight: 400;
+  letter-spacing: 0.1rem;
+  line-height: 2.5rem;
+  text-transform: uppercase;
+  color: #F4F2ED;
+  margin-bottom: 1rem;
+}
+html .view-2 .view-2-info p,
+body .view-2 .view-2-info p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: rgba(244, 242, 237, 0.6);
+  line-height: 1.8rem;
+}
+html .view-3,
+body .view-3 {
+  margin: 1rem 0 1rem 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+html .view-3 img,
+body .view-3 img {
+  width: 100%;
+  border-radius: 7px;
+}
+html .view-3 .view-3-info,
+body .view-3 .view-3-info {
+  padding: 2rem;
+  margin-top: 1rem;
+  background-color: #1E1E1E;
+  border-radius: 8px;
+}
+html .view-3 .view-3-info h3,
+body .view-3 .view-3-info h3 {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #F4F2ED;
+  margin-bottom: 5rem;
+}
+html .view-3 .view-3-info h1,
+body .view-3 .view-3-info h1 {
+  font-size: 2.4rem;
+  font-weight: 400;
+  letter-spacing: 0.1rem;
+  line-height: 2.5rem;
+  text-transform: uppercase;
+  color: #F4F2ED;
+  margin-bottom: 1rem;
+}
+html .view-3 .view-3-info p,
+body .view-3 .view-3-info p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: rgba(244, 242, 237, 0.6);
+  line-height: 1.8rem;
+}
+html .divider h1,
+body .divider h1 {
+  color: #F4F2ED;
+  font-size: 2.2rem;
+  font-weight: 400;
+  padding-left: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+html .divider .contact-link,
+body .divider .contact-link {
+  display: grid;
+  background-color: #CEBD63;
+  border-radius: 7px;
+  padding: 2rem;
+  margin-top: 1rem;
+}
+html .divider .contact-link h2,
+body .divider .contact-link h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.05rem;
+  margin-bottom: 1rem;
+}
+html .divider .contact-link h3,
+body .divider .contact-link h3 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  letter-spacing: 0.1rem;
+  margin-bottom: 0.6rem;
+  line-height: 2.5rem;
+}
+html .divider .contact-link a,
+body .divider .contact-link a {
+  margin-top: 0.6rem;
+  background-color: black;
+  text-align: center;
+  color: white;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  border-radius: 7px;
+}
+html .divider .contact-link a:hover,
+body .divider .contact-link a:hover {
+  color: black;
+  background-color: white;
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  transition: all 0.4s ease-in-out;
+  letter-spacing: -0.1rem;
+  cursor: pointer;
+}
+
+@media (min-width: 500px) {
+  /* wrap with the same parent as the original rules so specificity matches */
+  html .view-1 .hero-section,
+  body .view-1 .hero-section {
+    padding: 3rem;
+    padding-bottom: 7rem;
+    height: 90vh;
+    background-position: 50%;
+  }
+  html .view-1 .hero-section .hero-section-text h1,
+  body .view-1 .hero-section .hero-section-text h1 {
+    font-size: 4.2rem;
+    font-weight: 400;
+    line-height: 4rem;
+  }
+  html .view-1 .hero-section .hero-section-text p,
+  body .view-1 .hero-section .hero-section-text p {
+    font-size: 1.3rem;
+    font-weight: 400;
+  }
+  html .view-1 .nav .contact,
+  body .view-1 .nav .contact {
+    display: inline-block;
+  }
+  html .home-service-grid,
+  body .home-service-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+  html .home-service-grid a,
+  body .home-service-grid a {
+    padding: 3rem;
+  }
+  html .brand-logos,
+  body .brand-logos {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 2rem;
+    margin: 3rem 0 3rem 0;
+  }
+  html .brand-logos img,
+  body .brand-logos img {
+    min-height: 80%;
+  }
+  html .view-2 .view-2-info,
+  body .view-2 .view-2-info {
+    padding: 3rem;
+  }
+  html .view-2 .view-2-info h3,
+  body .view-2 .view-2-info h3 {
+    margin-bottom: 8rem;
+    letter-spacing: 0.05rem;
+  }
+  html .view-2 .view-2-info h1,
+  body .view-2 .view-2-info h1 {
+    font-size: 3.5rem;
+    font-weight: 350;
+    width: 90%;
+    padding-left: 0.3rem;
+    line-height: 3.5rem;
+  }
+  html .view-2 .view-2-info p,
+  body .view-2 .view-2-info p {
+    padding-top: 1rem;
+    font-size: 1.1rem;
+  }
+  html .view-3 .view-3-info,
+  body .view-3 .view-3-info {
+    padding: 3rem;
+  }
+  html .view-3 .view-3-info h3,
+  body .view-3 .view-3-info h3 {
+    margin-bottom: 8rem;
+    letter-spacing: 0.05rem;
+  }
+  html .view-3 .view-3-info h1,
+  body .view-3 .view-3-info h1 {
+    font-size: 3.5rem;
+    font-weight: 350;
+    width: 90%;
+    padding-left: 0.3rem;
+    line-height: 3.5rem;
+  }
+  html .view-3 .view-3-info p,
+  body .view-3 .view-3-info p {
+    padding-top: 1rem;
+    font-size: 1.1rem;
+  }
+  html .divider h1,
+  body .divider h1 {
+    padding: 1.5rem 0 1.5rem 2rem;
+    font-size: 2.7rem;
+    letter-spacing: 0.2rem;
+  }
+  html .divider .contact-link,
+  body .divider .contact-link {
+    padding: 3rem;
+  }
+  html .divider .contact-link h3,
+  body .divider .contact-link h3 {
+    font-weight: 400;
+    font-size: 4rem;
+    line-height: 4rem;
+  }
+  html .divider .contact-link a,
+  body .divider .contact-link a {
+    letter-spacing: 0.1rem;
+  }
+}
+@media (min-width: 1024px) {
+  html .view-1 .hero-section,
+  body .view-1 .hero-section {
+    padding: 7rem;
+  }
+  html .view-1 .hero-section .hero-section-text h1,
+  body .view-1 .hero-section .hero-section-text h1 {
+    font-size: 8rem;
+    line-height: 8rem;
+  }
+  html .view-1 .hero-section .hero-section-text h1 span,
+  body .view-1 .hero-section .hero-section-text h1 span {
+    padding-left: clamp(0rem, 5vw, 10rem);
+  }
+  html .view-1 .hero-section .hero-section-text p,
+  body .view-1 .hero-section .hero-section-text p {
+    font-size: 1.5rem;
+    padding-left: clamp(0rem, 5vw, 10rem);
+    width: 70%;
+  }
+  html .view-1 .nav .project,
+  html .view-1 .nav .service,
+  html .view-1 .nav .blog,
+  html .view-1 .nav .studio,
+  html .view-1 .nav .pages,
+  body .view-1 .nav .project,
+  body .view-1 .nav .service,
+  body .view-1 .nav .blog,
+  body .view-1 .nav .studio,
+  body .view-1 .nav .pages {
+    display: inline-block;
+  }
+  html .home-service-grid,
+  body .home-service-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr;
+  }
+  html .home-service-grid a,
+  body .home-service-grid a {
+    padding: 2rem;
+  }
+  html .home-service-grid a p,
+  body .home-service-grid a p {
+    line-height: 1.4rem;
+  }
+  html .brand-logos,
+  body .brand-logos {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 1fr;
+    gap: 3rem;
+    margin: 4rem 0 4rem 0;
+  }
+  html .brand-logos img,
+  body .brand-logos img {
+    max-height: 60px;
+  }
+  html .view-2,
+  body .view-2 {
+    flex-direction: row;
+    gap: 1rem;
+  }
+  html .view-2 img,
+  body .view-2 img {
+    width: 50%;
+    height: auto;
+    -o-object-fit: cover;
+       object-fit: cover;
+    border-radius: 7px;
+  }
+  html .view-2 .view-2-info,
+  body .view-2 .view-2-info {
+    margin: 0;
+    padding: 4rem;
+  }
+  html .view-2 .view-2-info h3,
+  body .view-2 .view-2-info h3 {
+    margin-bottom: 10rem;
+  }
+  html .view-2 .view-2-info h1,
+  body .view-2 .view-2-info h1 {
+    font-size: 4rem;
+    line-height: 4.5rem;
+    width: 90%;
+  }
+  html .view-2 .view-2-info p,
+  body .view-2 .view-2-info p {
+    font-size: 1.2rem;
+  }
+  html .view-3,
+  body .view-3 {
+    flex-direction: row-reverse;
+    gap: 1rem;
+  }
+  html .view-3 img,
+  body .view-3 img {
+    width: 50%;
+    height: auto;
+    -o-object-fit: cover;
+       object-fit: cover;
+    border-radius: 7px;
+  }
+  html .view-3 .view-3-info,
+  body .view-3 .view-3-info {
+    margin: 0;
+    padding: 4rem;
+  }
+  html .view-3 .view-3-info h3,
+  body .view-3 .view-3-info h3 {
+    margin-bottom: 10rem;
+  }
+  html .view-3 .view-3-info h1,
+  body .view-3 .view-3-info h1 {
+    font-size: 4rem;
+    line-height: 4.5rem;
+    width: 90%;
+  }
+  html .view-3 .view-3-info p,
+  body .view-3 .view-3-info p {
+    font-size: 1.2rem;
+  }
+  html .divider h1,
+  body .divider h1 {
+    padding: 1.5rem 0 1.5rem 2rem;
+    font-size: 2.7rem;
+    letter-spacing: 0.3rem;
+  }
+  html .divider .contact-link,
+  body .divider .contact-link {
+    padding: 4rem;
+    grid-template-columns: 1fr 0.2fr;
+    grid-template-rows: 0fr 1fr;
+    grid-template-areas: "contact contact" "heading link";
+  }
+  html .divider .contact-link h2,
+  body .divider .contact-link h2 {
+    grid-area: contact;
+    display: inline-block;
+  }
+  html .divider .contact-link h3,
+  body .divider .contact-link h3 {
+    width: 90%;
+    font-weight: 350;
+    font-size: 5.5rem;
+    line-height: 5rem;
+    grid-area: heading;
+  }
+  html .divider .contact-link a,
+  body .divider .contact-link a {
+    align-self: self-end;
+    grid-area: link;
+    letter-spacing: 0.15rem;
+  }
+}/*# sourceMappingURL=style.css.map */
